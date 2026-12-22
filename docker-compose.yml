@@ -1,0 +1,27 @@
+services:
+  postgres_data:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: etl
+      POSTGRES_PASSWORD: etl123
+      POSTGRES_DB: etl_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  airflow:
+    image: apache/airflow:2.9.3
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./config.json:/opt/airflow/config.json:ro
+    depends_on:
+      - postgres_data
+
+volumes:
+  pgdata:

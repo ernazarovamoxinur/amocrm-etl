@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1000,
+    "name": "Orient Savdo",
+    "created_at": 1795165109,
+    "updated_at": 1796893109
+  },
+  {
+    "id": 1001,
+    "name": "Tashkent Logistika",
+    "created_at": 1795251509,
+    "updated_at": 1796979509
+  },
+  {
+    "id": 1002,
+    "name": "Silk Road Tour",
+    "created_at": 1795337909,
+    "updated_at": 1797065909
+  },
+  {
+    "id": 1003,
+    "name": "Smart IT",
+    "created_at": 1795424309,
+    "updated_at": 1797152309
+  },
+  {
+    "id": 1004,
+    "name": "Fayz Qurilish",
+    "created_at": 1795510709,
+    "updated_at": 1797238709
+  }
+]

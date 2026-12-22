@@ -1,0 +1,13 @@
+{
+  "source": "api",
+  "subdomain": "SIZNING-SUBDOMAIN",
+  "domain": "amocrm.ru",
+  "access_token": "SIZNING_TOKEN",
+  "db": {
+    "host": "postgres_data",
+    "port": 5432,
+    "dbname": "etl_db",
+    "user": "etl",
+    "password": "etl123"
+  }
+}

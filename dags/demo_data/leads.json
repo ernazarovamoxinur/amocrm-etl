@@ -1,0 +1,137 @@
+[
+  {
+    "id": 3000,
+    "name": "Sdelka #1",
+    "price": 2100000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796029109,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 3001,
+    "name": "Sdelka #2",
+    "price": 2600000,
+    "status_id": 1003,
+    "pipeline_id": 5000,
+    "created_at": 1796115509,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 3002,
+    "name": "Sdelka #3",
+    "price": 400000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796201909,
+    "updated_at": 1797670709
+  },
+  {
+    "id": 3003,
+    "name": "Sdelka #4",
+    "price": 3500000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796288309,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 3004,
+    "name": "Sdelka #5",
+    "price": 2400000,
+    "status_id": 1003,
+    "pipeline_id": 5000,
+    "created_at": 1796374709,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 3005,
+    "name": "Sdelka #6",
+    "price": 400000,
+    "status_id": 1003,
+    "pipeline_id": 5000,
+    "created_at": 1796461109,
+    "updated_at": 1797670709
+  },
+  {
+    "id": 3006,
+    "name": "Sdelka #7",
+    "price": 1400000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796547509,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 3007,
+    "name": "Sdelka #8",
+    "price": 600000,
+    "status_id": 1002,
+    "pipeline_id": 5000,
+    "created_at": 1796633909,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 3008,
+    "name": "Sdelka #9",
+    "price": 2700000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796720309,
+    "updated_at": 1797670709
+  },
+  {
+    "id": 3009,
+    "name": "Sdelka #10",
+    "price": 1600000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1796806709,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 3010,
+    "name": "Sdelka #11",
+    "price": 3600000,
+    "status_id": 1002,
+    "pipeline_id": 5000,
+    "created_at": 1796893109,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 3011,
+    "name": "Sdelka #12",
+    "price": 400000,
+    "status_id": 1003,
+    "pipeline_id": 5000,
+    "created_at": 1796979509,
+    "updated_at": 1797670709
+  },
+  {
+    "id": 3012,
+    "name": "Sdelka #13",
+    "price": 800000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1797065909,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 3013,
+    "name": "Sdelka #14",
+    "price": 4100000,
+    "status_id": 1003,
+    "pipeline_id": 5000,
+    "created_at": 1797152309,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 3014,
+    "name": "Sdelka #15",
+    "price": 3800000,
+    "status_id": 1001,
+    "pipeline_id": 5000,
+    "created_at": 1797238709,
+    "updated_at": 1797670709
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 2000,
+    "name": "Aziz Karimov",
+    "first_name": "Aziz",
+    "last_name": "Karimov",
+    "created_at": 1795597109,
+    "updated_at": 1797325109
+  },
+  {
+    "id": 2001,
+    "name": "Dilnoza Rustamova",
+    "first_name": "Dilnoza",
+    "last_name": "Rustamova",
+    "created_at": 1795683509,
+    "updated_at": 1797411509
+  },
+  {
+    "id": 2002,
+    "name": "Bobur Aliyev",
+    "first_name": "Bobur",
+    "last_name": "Aliyev",
+    "created_at": 1795769909,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 2003,
+    "name": "Malika Yusupova",
+    "first_name": "Malika",
+    "last_name": "Yusupova",
+    "created_at": 1795856309,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 2004,
+    "name": "Jasur Tursunov",
+    "first_name": "Jasur",
+    "last_name": "Tursunov",
+    "created_at": 1795942709,
+    "updated_at": 1797670709
+  },
+  {
+    "id": 2005,
+    "name": "Nodira Sobirova",
+    "first_name": "Nodira",
+    "last_name": "Sobirova",
+    "created_at": 1796029109,
+    "updated_at": 1797325109
+  },
+  {
+    "id": 2006,
+    "name": "Sardor Ergashev",
+    "first_name": "Sardor",
+    "last_name": "Ergashev",
+    "created_at": 1796115509,
+    "updated_at": 1797411509
+  },
+  {
+    "id": 2007,
+    "name": "Zilola Hamidova",
+    "first_name": "Zilola",
+    "last_name": "Hamidova",
+    "created_at": 1796201909,
+    "updated_at": 1797497909
+  },
+  {
+    "id": 2008,
+    "name": "Otabek Nazarov",
+    "first_name": "Otabek",
+    "last_name": "Nazarov",
+    "created_at": 1796288309,
+    "updated_at": 1797584309
+  },
+  {
+    "id": 2009,
+    "name": "Madina Qodirova",
+    "first_name": "Madina",
+    "last_name": "Qodirova",
+    "created_at": 1796374709,
+    "updated_at": 1797670709
+  }
+]
